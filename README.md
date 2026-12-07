@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="App/Assets.xcassets/AppIcon.appiconset/Icon.png" alt="Solis App Icon (Light)" width="96" />
+&nbsp;&nbsp;&nbsp;
+<img src="App/Assets.xcassets/AppIcon.appiconset/Icon-Dark.png" alt="Solis App Icon (Dark)" width="96" />
+
 # Solis
 
 **Tangible Time, Focus & Ambient Light Sculptor for iPadOS 27**
